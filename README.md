@@ -20,6 +20,6 @@ A Discord bot that responds to messages in a designated channel using OpenAI's c
 ## Installation
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone https://github.com/AppleSeed0318/RAG-LLM-powered-Discord-bot.git
+cd RAG-LLM-powered-Discord-bot
 npm install discord.js dotenv openai @supabase/supabase-js
